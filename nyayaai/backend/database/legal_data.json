@@ -1,0 +1,214 @@
+{
+  "laws": [
+    {
+      "id": "ipc-302",
+      "act": "IPC",
+      "section": "302",
+      "title": "Punishment for Murder",
+      "description": "Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine.",
+      "keywords": ["murder", "killing", "death", "homicide", "302"],
+      "authority": "Police Station → Sessions Court",
+      "category": "criminal"
+    },
+    {
+      "id": "ipc-354",
+      "act": "IPC",
+      "section": "354",
+      "title": "Assault or criminal force to woman with intent to outrage her modesty",
+      "description": "Whoever assaults or uses criminal force to any woman, intending to outrage or knowing it to be likely that he will thereby outrage her modesty, shall be punished with imprisonment of either description for a term which shall not be less than one year but which may extend to five years, and shall also be liable to fine.",
+      "keywords": ["assault", "woman", "molestation", "outrage", "modesty", "harassment", "354"],
+      "authority": "Police Station → Sessions Court",
+      "category": "criminal"
+    },
+    {
+      "id": "ipc-375",
+      "act": "IPC",
+      "section": "375",
+      "title": "Rape",
+      "description": "A man is said to commit rape who has sexual intercourse with a woman under circumstances falling under any of six description: against her will, without her consent, with consent obtained under fear or fraud, with consent when she is of unsound mind or under intoxication, with consent when she is under 18 years, or when she is unable to communicate consent.",
+      "keywords": ["rape", "sexual assault", "375", "sexual intercourse"],
+      "authority": "Police Station → Sessions Court (Special Fast Track Court)",
+      "category": "criminal"
+    },
+    {
+      "id": "ipc-420",
+      "act": "IPC",
+      "section": "420",
+      "title": "Cheating and dishonestly inducing delivery of property",
+      "description": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+      "keywords": ["cheating", "fraud", "scam", "deception", "420", "property", "online fraud"],
+      "authority": "Police Station → Magistrate Court",
+      "category": "criminal"
+    },
+    {
+      "id": "ipc-498a",
+      "act": "IPC",
+      "section": "498A",
+      "title": "Husband or relative of husband of a woman subjecting her to cruelty",
+      "description": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine. Cruelty includes wilful conduct causing grave injury or danger to life, limb or health, and harassment to coerce meeting of unlawful demands for property.",
+      "keywords": ["498a", "domestic violence", "cruelty", "husband", "dowry harassment", "marital cruelty"],
+      "authority": "Police Station → Magistrate Court",
+      "category": "criminal"
+    },
+    {
+      "id": "ipc-504",
+      "act": "IPC",
+      "section": "504",
+      "title": "Intentional insult with intent to provoke breach of the peace",
+      "description": "Whoever intentionally insults, and thereby gives provocation to any person, intending or knowing it to be likely that such provocation will cause him to break the public peace, or to commit any other offence, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+      "keywords": ["insult", "provocation", "breach of peace", "504"],
+      "authority": "Police Station → Magistrate Court",
+      "category": "criminal"
+    },
+    {
+      "id": "ipc-506",
+      "act": "IPC",
+      "section": "506",
+      "title": "Punishment for criminal intimidation",
+      "description": "Whoever commits the offence of criminal intimidation shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both; and if the threat is to cause death or grievous hurt, or to destroy any property by fire, or to cause an offence punishable with death or imprisonment for life, or with imprisonment for a term which may extend to seven years, or to impute unchastity to a woman, shall be punished with imprisonment of either description for a term which may extend to seven years, or with fine, or with both.",
+      "keywords": ["threat", "intimidation", "506", "criminal intimidation"],
+      "authority": "Police Station → Magistrate Court",
+      "category": "criminal"
+    },
+    {
+      "id": "crpc-41",
+      "act": "CrPC",
+      "section": "41",
+      "title": "When police may arrest without warrant",
+      "description": "Any police officer may without an order from a Magistrate and without a warrant, arrest any person who has been concerned in any cognizable offence, or against whom a reasonable complaint has been made, or credible information has been received, or a reasonable suspicion exists of his having been so concerned. The Supreme Court in Arnesh Kumar case (2014) mandated that arrest must be necessary and police must provide reasons.",
+      "keywords": ["arrest", "police", "without warrant", "41", "crpc", "rights"],
+      "authority": "Police Station → High Court (for challenging illegal arrest)",
+      "category": "procedural"
+    },
+    {
+      "id": "crpc-154",
+      "act": "CrPC",
+      "section": "154",
+      "title": "Information in cognizable cases (FIR)",
+      "description": "Every information relating to the commission of a cognizable offence, if given orally to an officer in charge of a police station, shall be reduced to writing by him or under his direction, and be read over to the informant; and every such information, whether given in writing or reduced to writing as aforesaid, shall be signed by the person giving it. This is your right to register an FIR (First Information Report).",
+      "keywords": ["FIR", "first information report", "police complaint", "154", "cognizable"],
+      "authority": "Police Station",
+      "category": "procedural"
+    },
+    {
+      "id": "crpc-167",
+      "act": "CrPC",
+      "section": "167",
+      "title": "Procedure when investigation cannot be completed in twenty-four hours (Bail rights)",
+      "description": "If an arrested person cannot be released on bail and investigation is not complete within 24 hours, the police must produce the accused before a Magistrate. The Magistrate may authorize detention up to 15 days (police custody) or 60/90 days (judicial custody). After 60/90 days without chargesheet, the accused has a right to bail (default bail).",
+      "keywords": ["bail", "detention", "custody", "167", "default bail", "remand"],
+      "authority": "Magistrate Court",
+      "category": "procedural"
+    },
+    {
+      "id": "constitution-19",
+      "act": "Constitution",
+      "section": "Article 19",
+      "title": "Protection of certain rights regarding freedom of speech etc.",
+      "description": "All citizens shall have the right to: (a) freedom of speech and expression; (b) assemble peaceably and without arms; (c) form associations or unions or co-operative societies; (d) move freely throughout the territory of India; (e) reside and settle in any part of the territory of India; (g) practise any profession, or to carry on any occupation, trade or business. These rights can be restricted by the State on grounds of sovereignty, security, public order, decency, or morality.",
+      "keywords": ["freedom of speech", "fundamental rights", "article 19", "expression", "assembly"],
+      "authority": "High Court / Supreme Court (for violations)",
+      "category": "fundamental_rights"
+    },
+    {
+      "id": "constitution-21",
+      "act": "Constitution",
+      "section": "Article 21",
+      "title": "Protection of life and personal liberty",
+      "description": "No person shall be deprived of his life or personal liberty except according to procedure established by law. The Supreme Court has expanded this to include right to privacy, right to live with dignity, right to livelihood, right to education, right to health, right to a clean environment, and the right to free legal aid.",
+      "keywords": ["life", "liberty", "article 21", "fundamental rights", "privacy", "dignity"],
+      "authority": "High Court / Supreme Court",
+      "category": "fundamental_rights"
+    },
+    {
+      "id": "constitution-32",
+      "act": "Constitution",
+      "section": "Article 32",
+      "title": "Remedies for enforcement of rights conferred by this Part (Right to Constitutional Remedies)",
+      "description": "The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by Part III is guaranteed. The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari for the enforcement of any of the rights. Dr. B.R. Ambedkar called this 'the heart and soul of the Constitution.'",
+      "keywords": ["supreme court", "writ", "habeas corpus", "article 32", "constitutional remedy"],
+      "authority": "Supreme Court of India",
+      "category": "fundamental_rights"
+    },
+    {
+      "id": "constitution-226",
+      "act": "Constitution",
+      "section": "Article 226",
+      "title": "Power of High Courts to issue certain writs",
+      "description": "Every High Court shall have power, throughout the territories in relation to which it exercises jurisdiction, to issue to any person or authority, including the Government, directions, orders or writs, including writs in the nature of habeas corpus, mandamus, certiorari, prohibition and quo-warranto, for the enforcement of any of the rights conferred by Part III and for any other purpose.",
+      "keywords": ["high court", "writ", "habeas corpus", "226", "petition"],
+      "authority": "High Court",
+      "category": "fundamental_rights"
+    },
+    {
+      "id": "rti-act",
+      "act": "RTI Act 2005",
+      "section": "Section 6",
+      "title": "Right to Information - How to Apply",
+      "description": "A person who desires to obtain any information under the Right to Information Act 2005 shall make a request in writing or through electronic means in English or Hindi or in the official language of the area, to the Central Public Information Officer (CPIO) or State Public Information Officer (SPIO). The fee is Rs. 10 for central government and varies for states. The information must be provided within 30 days.",
+      "keywords": ["rti", "right to information", "information", "government", "transparency", "application"],
+      "authority": "Public Information Officer → First Appellate Authority → Central/State Information Commission",
+      "category": "civil"
+    },
+    {
+      "id": "consumer-protection",
+      "act": "Consumer Protection Act 2019",
+      "section": "Section 35",
+      "title": "Complaint before District Consumer Disputes Redressal Commission",
+      "description": "A complaint relating to goods bought or services hired or availed of and the value of goods or services paid is up to Rs. 1 Crore, may be filed before the District Consumer Disputes Redressal Commission. Complaints can be filed against defective goods, deficient services, unfair trade practices, and restrictive trade practices. The complaint must be filed within 2 years from the date of cause of action.",
+      "keywords": ["consumer complaint", "product defect", "service deficiency", "refund", "online shopping", "consumer court", "consumer forum"],
+      "authority": "District Consumer Forum (up to 1 Cr) → State Commission (up to 10 Cr) → National Commission (above 10 Cr)",
+      "category": "civil"
+    },
+    {
+      "id": "labour-minimum-wages",
+      "act": "Minimum Wages Act 1948",
+      "section": "Section 12",
+      "title": "Fixing of minimum rates of wages",
+      "description": "The employer must pay to every employee engaged in scheduled employment under him wages at a rate not less than the minimum rates of wages fixed by notification for that class of employees. An employee can file a complaint for non-payment before the Labour Commissioner or the Authority appointed under the Act. The claim can include up to 10 times the unpaid wages as compensation.",
+      "keywords": ["minimum wages", "salary", "wages", "labour", "employer", "worker rights"],
+      "authority": "Labour Commissioner → Labour Court",
+      "category": "labour"
+    },
+    {
+      "id": "domestic-violence",
+      "act": "Protection of Women from Domestic Violence Act 2005",
+      "section": "Section 12",
+      "title": "Application to Magistrate",
+      "description": "An aggrieved person or a Protection Officer or any other person on behalf of the aggrieved person may present an application to the Magistrate seeking one or more reliefs under this Act. An aggrieved person may file a complaint with the Protection Officer, Service Provider, or directly before a Magistrate. Reliefs include Protection Orders, Residence Orders, Monetary Relief, Custody Orders, and Compensation Orders.",
+      "keywords": ["domestic violence", "wife", "husband", "abuse", "protection order", "shelter"],
+      "authority": "Protection Officer → Magistrate Court",
+      "category": "criminal"
+    },
+    {
+      "id": "cyber-crime",
+      "act": "IT Act 2000",
+      "section": "Section 66",
+      "title": "Computer related offences",
+      "description": "If any person, dishonestly or fraudulently, does any act referred to in section 43 (damage to computer system), he shall be punishable with imprisonment for a term which may extend to three years or with fine which may extend to five lakh rupees or with both. Cyber fraud, hacking, identity theft, online cheating should be reported at cybercrime.gov.in or the nearest Cyber Crime Police Station.",
+      "keywords": ["cyber crime", "hacking", "online fraud", "it act", "cybercrime", "internet", "social media"],
+      "authority": "Cyber Crime Police Station → cybercrime.gov.in",
+      "category": "criminal"
+    },
+    {
+      "id": "property-dispute",
+      "act": "Transfer of Property Act 1882 / CPC",
+      "section": "General",
+      "title": "Property Disputes and Land Records",
+      "description": "Property disputes in India include title disputes, boundary disputes, encroachment, benami transactions, and landlord-tenant issues. Disputes over immovable property are to be filed in Civil Court of the jurisdiction where the property is situated. For urgent matters, an injunction can be sought. Mutation/Registry disputes should be addressed to the Revenue Department. Rent disputes go to the Rent Controller.",
+      "keywords": ["property", "land", "dispute", "encroachment", "landlord", "tenant", "rent", "boundary"],
+      "authority": "Civil Court / Revenue Court / Rent Controller",
+      "category": "civil"
+    },
+    {
+      "id": "posh-act",
+      "act": "Sexual Harassment of Women at Workplace Act 2013 (POSH)",
+      "section": "Section 9",
+      "title": "Complaint of sexual harassment",
+      "description": "An aggrieved woman may make a written complaint of sexual harassment at the workplace to the Internal Committee (IC) within three months from the date of the incident. If there is no IC or if the complaint is against the employer, the complaint shall be filed to the Local Committee (LC). The inquiry must be completed within 90 days.",
+      "keywords": ["sexual harassment", "workplace", "office", "posh", "harassment", "employer"],
+      "authority": "Internal Committee (IC) → Local Committee (LC) → Labour Commissioner",
+      "category": "labour"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --saffron: #FF9933;
+  --india-green: #138808;
+  --navy: #000080;
+  --bg-dark: #0c0e15;
+  --card-bg: #13151f;
+  --border: #252836;
+  --text-muted: #7c8296;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: #e8eaf0;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-dark); }
+::-webkit-scrollbar-thumb { background: #2a2d3a; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #3a3d4a; }
+
+/* Tricolor accent bar */
+.tricolor-bar {
+  background: linear-gradient(to right, #FF9933 33.3%, #ffffff 33.3%, #ffffff 66.6%, #138808 66.6%);
+  height: 3px;
+}
+
+/* Chat bubble styles */
+.chat-bubble-user {
+  background: linear-gradient(135deg, #FF9933, #e07c00);
+  color: white;
+  border-radius: 18px 18px 4px 18px;
+}
+
+.chat-bubble-ai {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 18px 18px 18px 4px;
+}
+
+/* Law card */
+.law-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.law-card:hover {
+  border-color: #FF9933;
+  transform: translateY(-1px);
+}
+
+/* Typing indicator */
+.typing-dot {
+  animation: typing-bounce 1.2s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) { animation-delay: 0.2s; }
+.typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typing-bounce {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-6px); opacity: 1; }
+}
+
+/* Glow effect for active mic */
+.mic-active {
+  box-shadow: 0 0 0 0 rgba(255, 153, 51, 0.4);
+  animation: mic-pulse 1.5s ease-out infinite;
+}
+
+@keyframes mic-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 153, 51, 0.4); }
+  70% { box-shadow: 0 0 0 16px rgba(255, 153, 51, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 153, 51, 0); }
+}
+
+/* Prose formatting for AI responses */
+.ai-prose p { margin-bottom: 0.75rem; }
+.ai-prose ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.75rem; }
+.ai-prose li { margin-bottom: 0.25rem; }
+.ai-prose strong { color: #FF9933; font-weight: 600; }
+.ai-prose h3 { font-weight: 600; margin-bottom: 0.5rem; color: #fff; }
+
+/* Document preview */
+.document-preview {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  color: #c8cad5;
+}
+
+/* Shimmer loading */
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, #1a1d27 25%, #252836 50%, #1a1d27 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Mobile chat input pin */
+@media (max-width: 768px) {
+  .chat-input-container {
+    position: sticky;
+    bottom: 0;
+    background: var(--bg-dark);
+    padding: 12px;
+    border-top: 1px solid var(--border);
+  }
+}

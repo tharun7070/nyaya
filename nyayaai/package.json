@@ -1,0 +1,14 @@
+{
+  "name": "nyayaai",
+  "version": "1.0.0",
+  "description": "NyayaAI - Multilingual AI Legal Assistant for India",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend && npm start",
+    "build:frontend": "cd frontend && npm run build"
+  },
+  "keywords": ["india", "legal", "ai", "rti", "fir", "multilingual"],
+  "license": "MIT"
+}
